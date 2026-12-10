@@ -17,5 +17,4 @@ A drum trigger (VST3): finds the hits on a drum track and fires your samples on 
 ## Status
 
 - Windows 64-bit, VST3 only. Version 0.1.0 is an early release.
-- Native AAX for Pro Tools is not available yet (it needs Avid developer signing).
 - The source code is not published.
