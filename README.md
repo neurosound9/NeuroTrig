@@ -14,11 +14,6 @@ A drum trigger (VST3): finds the hits on a drum track and fires your samples on 
 - Samples are stored inside the project, so it opens on another computer even without the original files.
 - Resizable window (75 to 200 %). There is also a small hidden surprise.
 
-## Download
-
-Get the latest build from the [Releases](../../releases) page: `NeuroTrig-VST3-win64-v0.1.0.zip`.
-Unzip it and copy `NeuroTrig.vst3` to `C:\Program Files\Common Files\VST3\` (administrator rights needed), then rescan plugins in your DAW.
-
 ## Status
 
 - Windows 64-bit, VST3 only. Version 0.1.0 is an early release.
