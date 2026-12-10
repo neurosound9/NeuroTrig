@@ -1,6 +1,6 @@
 # NeuroTrig
 
-A drum trigger (VST3): finds the hits on a drum track and fires your samples on every hit. Free, non-commercial, part of the Neuro plugin family.
+A drum trigger (VST3): finds the hits on a drum track and fires your samples on every hit. Part of the Neuro Audio plugin family.
 
 ![NeuroTrig](NeuroTrig-screenshot.png)
 
@@ -24,7 +24,3 @@ Unzip it and copy `NeuroTrig.vst3` to `C:\Program Files\Common Files\VST3\` (adm
 - Windows 64-bit, VST3 only. Version 0.1.0 is an early release.
 - Native AAX for Pro Tools is not available yet (it needs Avid developer signing).
 - The source code is not published.
-
-## License
-
-Free to use for personal and professional audio work, with no warranty. See [LICENSE.txt](LICENSE.txt). Built with JUCE and the VST3 SDK.
